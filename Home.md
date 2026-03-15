@@ -2,10 +2,10 @@
 
 Documentation for [Praktor](https://github.com/mtzanidakis/praktor) — a personal AI agent assistant.
 
-For installation and quick start, see the [README](https://github.com/mtzanidakis/praktor#readme).
-
 ## Contents
 
+- **[Getting Started](Getting-Started)** — Installation and first run
+- **[Upgrading](Upgrading)** — How to update Praktor
 - **[Hot Config Reload](Hot-Config-Reload)** — Live config changes without restarting
 - **[Vault](Vault)** — Encrypted secrets management
 - **[Browser Automation](Browser-Automation)** — Web browsing and automation via agent-browser

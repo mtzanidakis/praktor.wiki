@@ -1,7 +1,8 @@
 **[Home](Home)**
 
 **Getting Started**
-- [README](https://github.com/mtzanidakis/praktor#readme)
+- [Getting Started](Getting-Started)
+- [Upgrading](Upgrading)
 - [Getting Help](Getting-Help)
 
 **Configuration**
