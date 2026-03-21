@@ -10,6 +10,7 @@
 - [Vault](Vault)
 
 **Features**
+- [Voice Messages](Voice-Messages)
 - [Browser Automation](Browser-Automation)
 - [AgentMail](AgentMail)
 - [Nix Package Manager](Nix-Package-Manager)
